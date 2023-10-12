@@ -3,15 +3,8 @@
 **STB**
 
 * [Podstawowa konfiguracja TVIP](https://github.com/tomaszfnw/4b_w_test/wiki/Konfiguracja) 
-  * Przykład konfiguracji dla TVIP (DHCP oraz PROVISIONING)
 * Instrukcje obsługi dekoderów 
-* Instrukcja TVIP 
-* Instrukcja Arris 
 * Resetowanie urządzenia do ustawień fabrycznych 
-* TVIP 
-* Arris 
-* MAG 
-
 
 **API / LMS**
 
@@ -25,9 +18,7 @@
 **HIBOX**
 
 * Dodawanie / konfiguracja urządzeń 
-* TVIP 
-* MAG 
-* Arris 
+* Lista kanałowa
 * Dokumentacja InfoPage - Remote Site Launcher 
 * DLX w przeglądarce 
 
