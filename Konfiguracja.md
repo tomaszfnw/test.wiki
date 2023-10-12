@@ -1,5 +1,3 @@
-## Konfiguracja
-
 **Proszę o konfigurowanie nowych urządzeń wg. poniższych przykładów:**
 
 
