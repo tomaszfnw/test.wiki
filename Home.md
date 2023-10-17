@@ -1,1 +1,30 @@
-Welcome to the 4b_w_test wiki!
+**Spis treści:**
+
+**STB**
+
+* [Podstawowa konfiguracja TVIP](https://github.com/tomaszfnw/4b_w_test/wiki/Konfiguracja) 
+* Instrukcje obsługi dekoderów 
+* Resetowanie urządzenia do ustawień fabrycznych 
+
+**API / LMS**
+
+* API 4BOX 
+* Wtyczka LMS 
+
+**PCTV**
+
+* Przekierowanie PCTV - konfiguracja APACHE 
+
+**HIBOX**
+
+* Dodawanie / konfiguracja urządzeń 
+* Lista kanałowa
+* Dokumentacja InfoPage - Remote Site Launcher 
+* DLX w przeglądarce 
+
+**FAQ**
+
+* Nowy pilot TVIP nie działa poprawnie 
+* STB wyświetla planszę logowania  
+* Obraz lub dźwięk zacina się po przełączeniu kanału 
+* Zmiana logotypu 
